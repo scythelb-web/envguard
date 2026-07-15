@@ -1,0 +1,13 @@
+[project]
+name = "envguard"
+version = "0.1.0"
+description = "Validate your .env files against a schema"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+envguard = "envguard.cli:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
